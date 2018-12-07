@@ -7,10 +7,10 @@ This tutorial consists out of 3 parts. The first part will introduce you to Jupy
 
 ## [2. Data import and inspection](https://github.com/ohdoking/machine-learning-101/wiki/Data-import-and-inspection)
 
-## [3. Machine Learning](machine_learning.ipynb)
+## [3. Machine Learning]()
 
-## [4. Recommendation Engine](recommendation_engine.ipynb)
+## [4. Recommendation Engine]()
 
-## 4. Extras
+## [5. Extras]()
 
 by Pieter Buteneers (@pieterbuteneers) and Bart De Vylder
