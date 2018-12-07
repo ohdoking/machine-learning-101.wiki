@@ -5,7 +5,7 @@ This tutorial consists out of 3 parts. The first part will introduce you to Jupy
 
 ## [1. Notebook and Numpy introduction](https://github.com/ohdoking/machine-learning-101/wiki/Jupyter-Notebook-and-NumPy-introduction)
 
-## [2. Data import and inspection] (https://github.com/ohdoking/machine-learning-101/wiki/Data-import-and-inspection)
+## [2. Data import and inspection](https://github.com/ohdoking/machine-learning-101/wiki/Data-import-and-inspection)
 
 ## [3. Machine Learning](machine_learning.ipynb)
 
