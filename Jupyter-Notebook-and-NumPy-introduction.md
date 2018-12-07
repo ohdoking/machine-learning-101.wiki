@@ -212,7 +212,7 @@ plt.show()
 ```
 
 
-![png](output_16_0.png)
+![output_16_0](https://user-images.githubusercontent.com/4298268/49670040-8f702d80-fa63-11e8-9b26-7632c5e42ac0.png)
 
 
 Plotting a list of X and Y values:
@@ -224,8 +224,7 @@ plt.show()
 ```
 
 
-![png](output_18_0.png)
-
+![output_18_0](https://user-images.githubusercontent.com/4298268/49669927-3b654900-fa63-11e8-9ab1-50e40ba9456b.png)
 
 Using mathematical functions and plotting more than one line on a graph
 
@@ -242,6 +241,6 @@ plt.show()
 ```
 
 
-![png](output_20_0.png)
+![output_20_0](https://user-images.githubusercontent.com/4298268/49670008-7798a980-fa63-11e8-8d35-20e02b199409.png)
 
 
