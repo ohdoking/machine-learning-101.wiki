@@ -1,6 +1,6 @@
 # ML Terminology
 
-## Extrapolation
+## Extrapolation(외삽법)
 
 In mathematics, extrapolation is the process of estimating, beyond the original observation range, the value of a variable on the basis of its relationship with another variable. 
 
